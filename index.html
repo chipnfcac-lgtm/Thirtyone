@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - Dandy & 31 Hats</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; padding: 20px; background-color: #1a1a1a; color: #fff; }
+        h1 { color: #00d4ff; text-align: center; border-bottom: 2px solid #333; padding-bottom: 10px; margin-top: 40px; }
+        h2 { color: #ffcc00; text-align: center; margin-top: 50px; text-transform: uppercase; letter-spacing: 2px; }
+        
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+            gap: 15px; 
+            padding: 20px;
+        }
+
+        .card { 
+            background: #2a2a2a; 
+            border: 1px solid #444; 
+            border-radius: 8px; 
+            transition: 0.3s; 
+            overflow: hidden;
+        }
+
+        .card:hover { 
+            transform: translateY(-5px); 
+            border-color: #00d4ff; 
+            box-shadow: 0 5px 15px rgba(0,212,255,0.3);
+        }
+
+        .card a { 
+            text-decoration: none; 
+            color: #eee; 
+            padding: 20px; 
+            display: block; 
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>PROYECTOS 31 HATS</h1>
+    <div class="grid">
+        <div class="card"><a href="31%20anniversario/index.html">31 Anniversario</a></div>
+        <div class="card"><a href="31%20backpack/index.html">31 Backpack</a></div>
+        <div class="card"><a href="31%20ball/index.html">31 Ball</a></div>
+        <div class="card"><a href="31%20blackout/index.html">31 Blackout</a></div>
+        <div class="card"><a href="31%20crystal%20white/index.html">31 Crystal White</a></div>
+        <div class="card"><a href="31%20Electric/index.html">31 Electric</a></div>
+        <div class="card"><a href="31%20flames/index.html">31 Flames</a></div>
+        <div class="card"><a href="31%20forever/index.html">31 Forever</a></div>
+        <div class="card"><a href="31%20grafiti/index.html">31 Grafiti</a></div>
+        <div class="card"><a href="31%20La%20blue%20chrome/index.html">31 La Blue Chrome</a></div>
+        <div class="card"><a href="31%20La%20chrome/index.html">31 La Chrome</a></div>
+        <div class="card"><a href="31%20La%20thorns/index.html">31 La Thorns</a></div>
+        <div class="card"><a href="31%20mago/index.html">31 Mago</a></div>
+        <div class="card"><a href="31%20mago%20negro/index.html">31 Mago Negro</a></div>
+        <div class="card"><a href="31%20murakami/index.html">31 Murakami</a></div>
+        <div class="card"><a href="31%20nubes%20azules/index.html">31 Nubes Azules</a></div>
+        <div class="card"><a href="31%20pages%2031/index.html">31 Pages 31</a></div>
+        <div class="card"><a href="31%20Series/index.html">31 Series</a></div>
+        <div class="card"><a href="31%20steelhead/index.html">31 Steelhead</a></div>
+        <div class="card"><a href="31%20TOH%20chrome/index.html">31 TOH Chrome</a></div>
+    </div>
+
+<script>
+        // ESTA FUNCIÓN REINICIA EL CONTADOR AL HACER CLIC EN CUALQUIER ENLACE
+        document.querySelectorAll('.card a').forEach(anchor => {
+            anchor.addEventListener('click', function() {
+                // Borra el dato 'contador' antes de entrar al proyecto
+                localStorage.removeItem('contador'); 
+                // Si en tus códigos usas otro nombre, puedes añadirlo aquí abajo:
+                // localStorage.removeItem('puntos');
+            });
+        });
+    </script>
+</body>
+</html>
